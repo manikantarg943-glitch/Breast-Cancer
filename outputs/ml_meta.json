@@ -1,0 +1,11 @@
+{
+  "split_note": "Slide-grouped split (GroupShuffleSplit): 7 train slides (40 images) / 3 test slides (18 images). Zero slide overlap.",
+  "best_model_name": "SVM",
+  "class_names": [
+    "Benign",
+    "Malignant"
+  ],
+  "feature_count": 25,
+  "mask_source": "ground_truth",
+  "channel_mode": "Red Channel"
+}

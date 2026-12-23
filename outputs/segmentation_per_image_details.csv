@@ -1,0 +1,465 @@
+image_filename,class_label,slide_id,method,latency_ms,dice,iou,pixel_accuracy,sensitivity,specificity,precision,pred_area_pct,gt_area_pct
+ytma10_010704_benign1_ccd.tif,Benign,ytma10_010704,Otsu Automatic Thresholding,7.9,0.1364,0.0732,0.819,0.9488,0.817,0.0735,19.454,1.507
+ytma10_010704_benign1_ccd.tif,Benign,ytma10_010704,Global Binary Thresholding,0.4,0.0297,0.0151,0.0172,1.0,0.0021,0.0151,99.79,1.507
+ytma10_010704_benign1_ccd.tif,Benign,ytma10_010704,Inverse Binary Thresholding,0.48,0.0588,0.0303,0.9344,0.1361,0.9466,0.0375,5.465,1.507
+ytma10_010704_benign1_ccd.tif,Benign,ytma10_010704,Adaptive Mean Thresholding,2.76,0.1163,0.0617,0.8011,0.8682,0.8001,0.0623,20.995,1.507
+ytma10_010704_benign1_ccd.tif,Benign,ytma10_010704,Adaptive Gaussian Thresholding,12.4,0.1089,0.0576,0.8222,0.7208,0.8238,0.0589,18.442,1.507
+ytma10_010704_benign1_ccd.tif,Benign,ytma10_010704,K-Means Clustering,509.9,0.1255,0.0669,0.8851,0.5471,0.8903,0.0709,11.633,1.507
+ytma10_010704_benign1_ccd.tif,Benign,ytma10_010704,Watershed (Distance Transform),86.7,0.1418,0.0763,0.8393,0.8812,0.8387,0.0771,17.218,1.507
+ytma10_010704_benign1_ccd.tif,Benign,ytma10_010704,Active Contour (Chan-Vese),1272.67,0.1378,0.074,0.8302,0.9001,0.8292,0.0746,18.182,1.507
+ytma10_010704_benign2_ccd.tif,Benign,ytma10_010704,Otsu Automatic Thresholding,1.23,0.1951,0.1081,0.8782,0.9982,0.8764,0.1081,13.655,1.479
+ytma10_010704_benign2_ccd.tif,Benign,ytma10_010704,Global Binary Thresholding,0.36,0.0291,0.0148,0.0149,1.0,0.0001,0.0148,99.987,1.479
+ytma10_010704_benign2_ccd.tif,Benign,ytma10_010704,Inverse Binary Thresholding,0.35,0.2886,0.1686,0.9788,0.2902,0.9892,0.2871,1.495,1.479
+ytma10_010704_benign2_ccd.tif,Benign,ytma10_010704,Adaptive Mean Thresholding,2.56,0.1954,0.1083,0.8911,0.8947,0.891,0.1097,12.06,1.479
+ytma10_010704_benign2_ccd.tif,Benign,ytma10_010704,Adaptive Gaussian Thresholding,15.38,0.2045,0.1139,0.9091,0.79,0.9109,0.1175,9.947,1.479
+ytma10_010704_benign2_ccd.tif,Benign,ytma10_010704,K-Means Clustering,306.78,0.4524,0.2923,0.967,0.9214,0.9677,0.2998,4.545,1.479
+ytma10_010704_benign2_ccd.tif,Benign,ytma10_010704,Watershed (Distance Transform),53.56,0.3006,0.1769,0.9322,0.9858,0.9314,0.1773,8.221,1.479
+ytma10_010704_benign2_ccd.tif,Benign,ytma10_010704,Active Contour (Chan-Vese),1020.36,0.2776,0.1612,0.9247,0.9791,0.9238,0.1618,8.951,1.479
+ytma10_010704_benign3_ccd.tif,Benign,ytma10_010704,Otsu Automatic Thresholding,1.19,0.2163,0.1213,0.8433,0.9824,0.8402,0.1215,17.794,2.201
+ytma10_010704_benign3_ccd.tif,Benign,ytma10_010704,Global Binary Thresholding,0.4,0.0433,0.0221,0.0269,1.0,0.005,0.0221,99.508,2.201
+ytma10_010704_benign3_ccd.tif,Benign,ytma10_010704,Inverse Binary Thresholding,1.46,0.292,0.1709,0.9441,0.5239,0.9535,0.2024,5.699,2.201
+ytma10_010704_benign3_ccd.tif,Benign,ytma10_010704,Adaptive Mean Thresholding,2.75,0.2128,0.119,0.868,0.8105,0.8692,0.1225,14.572,2.201
+ytma10_010704_benign3_ccd.tif,Benign,ytma10_010704,Adaptive Gaussian Thresholding,10.81,0.2261,0.1275,0.8933,0.7077,0.8975,0.1345,11.581,2.201
+ytma10_010704_benign3_ccd.tif,Benign,ytma10_010704,K-Means Clustering,261.6,0.2705,0.1564,0.8913,0.9154,0.8907,0.1587,12.701,2.201
+ytma10_010704_benign3_ccd.tif,Benign,ytma10_010704,Watershed (Distance Transform),71.61,0.2259,0.1274,0.8768,0.8164,0.8782,0.1311,13.708,2.201
+ytma10_010704_benign3_ccd.tif,Benign,ytma10_010704,Active Contour (Chan-Vese),996.3,0.2256,0.1271,0.8559,0.9531,0.8537,0.1279,16.403,2.201
+ytma10_010704_malignant1_ccd.tif,Malignant,ytma10_010704,Otsu Automatic Thresholding,0.96,0.0852,0.0445,0.7117,0.9309,0.7085,0.0446,30.074,1.441
+ytma10_010704_malignant1_ccd.tif,Malignant,ytma10_010704,Global Binary Thresholding,0.27,0.0285,0.0144,0.016,1.0,0.0016,0.0144,99.844,1.441
+ytma10_010704_malignant1_ccd.tif,Malignant,ytma10_010704,Inverse Binary Thresholding,0.35,0.104,0.0548,0.9593,0.1638,0.9709,0.0761,3.101,1.441
+ytma10_010704_malignant1_ccd.tif,Malignant,ytma10_010704,Adaptive Mean Thresholding,2.71,0.0779,0.0405,0.7102,0.8494,0.7081,0.0408,29.989,1.441
+ytma10_010704_malignant1_ccd.tif,Malignant,ytma10_010704,Adaptive Gaussian Thresholding,13.32,0.0716,0.0371,0.7408,0.6931,0.7415,0.0377,26.475,1.441
+ytma10_010704_malignant1_ccd.tif,Malignant,ytma10_010704,K-Means Clustering,410.03,0.1044,0.0551,0.8259,0.7039,0.8277,0.0564,17.994,1.441
+ytma10_010704_malignant1_ccd.tif,Malignant,ytma10_010704,Watershed (Distance Transform),97.64,0.0974,0.0512,0.7909,0.7825,0.791,0.0519,21.728,1.441
+ytma10_010704_malignant1_ccd.tif,Malignant,ytma10_010704,Active Contour (Chan-Vese),1210.74,0.0914,0.0479,0.7591,0.8402,0.7579,0.0483,25.069,1.441
+ytma10_010704_malignant2_ccd.tif,Malignant,ytma10_010704,Otsu Automatic Thresholding,1.03,0.1513,0.0818,0.8076,0.8561,0.8066,0.083,20.666,2.003
+ytma10_010704_malignant2_ccd.tif,Malignant,ytma10_010704,Global Binary Thresholding,0.39,0.0394,0.0201,0.0239,1.0,0.0039,0.0201,99.617,2.003
+ytma10_010704_malignant2_ccd.tif,Malignant,ytma10_010704,Inverse Binary Thresholding,0.27,0.0832,0.0434,0.9435,0.128,0.9602,0.0617,4.157,2.003
+ytma10_010704_malignant2_ccd.tif,Malignant,ytma10_010704,Adaptive Mean Thresholding,2.48,0.135,0.0724,0.7782,0.8636,0.7765,0.0732,23.633,2.003
+ytma10_010704_malignant2_ccd.tif,Malignant,ytma10_010704,Adaptive Gaussian Thresholding,12.68,0.1369,0.0735,0.8066,0.7659,0.8074,0.0752,20.405,2.003
+ytma10_010704_malignant2_ccd.tif,Malignant,ytma10_010704,K-Means Clustering,371.78,0.1381,0.0742,0.8852,0.4593,0.8939,0.0813,11.318,2.003
+ytma10_010704_malignant2_ccd.tif,Malignant,ytma10_010704,Watershed (Distance Transform),72.6,0.1567,0.085,0.8565,0.6654,0.8605,0.0888,15.008,2.003
+ytma10_010704_malignant2_ccd.tif,Malignant,ytma10_010704,Active Contour (Chan-Vese),1240.86,0.1503,0.0812,0.8305,0.7481,0.8322,0.0835,17.941,2.003
+ytma10_010704_malignant3_ccd.tif,Malignant,ytma10_010704,Otsu Automatic Thresholding,1.2,0.137,0.0735,0.6439,0.8905,0.6358,0.0742,38.088,3.173
+ytma10_010704_malignant3_ccd.tif,Malignant,ytma10_010704,Global Binary Thresholding,0.38,0.0619,0.032,0.0388,1.0,0.0073,0.032,99.288,3.173
+ytma10_010704_malignant3_ccd.tif,Malignant,ytma10_010704,Inverse Binary Thresholding,0.36,0.0908,0.0476,0.8809,0.1875,0.9036,0.0599,9.928,3.173
+ytma10_010704_malignant3_ccd.tif,Malignant,ytma10_010704,Adaptive Mean Thresholding,2.59,0.1305,0.0698,0.6892,0.735,0.6877,0.0716,32.575,3.173
+ytma10_010704_malignant3_ccd.tif,Malignant,ytma10_010704,Adaptive Gaussian Thresholding,13.52,0.1278,0.0682,0.7351,0.6114,0.7392,0.0713,27.197,3.173
+ytma10_010704_malignant3_ccd.tif,Malignant,ytma10_010704,K-Means Clustering,377.22,0.1322,0.0708,0.7998,0.4807,0.8103,0.0767,19.897,3.173
+ytma10_010704_malignant3_ccd.tif,Malignant,ytma10_010704,Watershed (Distance Transform),71.41,0.0805,0.0419,0.8438,0.2154,0.8644,0.0495,13.809,3.173
+ytma10_010704_malignant3_ccd.tif,Malignant,ytma10_010704,Active Contour (Chan-Vese),1263.99,0.1371,0.0736,0.6588,0.8543,0.6524,0.0745,36.366,3.173
+ytma12_010804_benign1_ccd.tif,Benign,ytma12_010804,Otsu Automatic Thresholding,1.07,0.2475,0.1412,0.8859,0.9671,0.8843,0.1419,13.223,1.94
+ytma12_010804_benign1_ccd.tif,Benign,ytma12_010804,Global Binary Thresholding,0.31,0.0364,0.0185,0.0221,0.9521,0.0037,0.0186,99.548,1.94
+ytma12_010804_benign1_ccd.tif,Benign,ytma12_010804,Inverse Binary Thresholding,0.37,0.3071,0.1814,0.9429,0.6527,0.9486,0.2008,6.305,1.94
+ytma12_010804_benign1_ccd.tif,Benign,ytma12_010804,Adaptive Mean Thresholding,2.71,0.176,0.0965,0.8435,0.8615,0.8431,0.098,17.056,1.94
+ytma12_010804_benign1_ccd.tif,Benign,ytma12_010804,Adaptive Gaussian Thresholding,13.08,0.2017,0.1122,0.8766,0.8033,0.8781,0.1153,13.512,1.94
+ytma12_010804_benign1_ccd.tif,Benign,ytma12_010804,K-Means Clustering,333.72,0.2923,0.1712,0.9161,0.8933,0.9165,0.1748,9.917,1.94
+ytma12_010804_benign1_ccd.tif,Benign,ytma12_010804,Watershed (Distance Transform),81.87,0.249,0.1422,0.8986,0.8669,0.8992,0.1454,11.565,1.94
+ytma12_010804_benign1_ccd.tif,Benign,ytma12_010804,Active Contour (Chan-Vese),1179.07,0.2449,0.1395,0.8893,0.9257,0.8886,0.1411,12.724,1.94
+ytma12_010804_benign2_ccd.tif,Benign,ytma12_010804,Otsu Automatic Thresholding,1.05,0.2124,0.1188,0.8941,0.9427,0.8933,0.1197,11.933,1.515
+ytma12_010804_benign2_ccd.tif,Benign,ytma12_010804,Global Binary Thresholding,0.35,0.0298,0.0151,0.0154,1.0,0.0003,0.0151,99.97,1.515
+ytma12_010804_benign2_ccd.tif,Benign,ytma12_010804,Inverse Binary Thresholding,0.35,0.2728,0.1579,0.9493,0.6275,0.9543,0.1743,5.454,1.515
+ytma12_010804_benign2_ccd.tif,Benign,ytma12_010804,Adaptive Mean Thresholding,2.82,0.12,0.0638,0.7981,0.9091,0.7964,0.0643,21.429,1.515
+ytma12_010804_benign2_ccd.tif,Benign,ytma12_010804,Adaptive Gaussian Thresholding,14.02,0.1346,0.0722,0.8337,0.8539,0.8334,0.0731,17.7,1.515
+ytma12_010804_benign2_ccd.tif,Benign,ytma12_010804,K-Means Clustering,406.85,0.2362,0.1339,0.9153,0.8645,0.9161,0.1368,9.574,1.515
+ytma12_010804_benign2_ccd.tif,Benign,ytma12_010804,Watershed (Distance Transform),62.63,0.2171,0.1218,0.902,0.8969,0.9021,0.1235,10.999,1.515
+ytma12_010804_benign2_ccd.tif,Benign,ytma12_010804,Active Contour (Chan-Vese),1145.49,0.2122,0.1187,0.9055,0.8405,0.9065,0.1214,10.482,1.515
+ytma12_010804_benign3_ccd.tif,Benign,ytma12_010804,Otsu Automatic Thresholding,0.81,0.1732,0.0948,0.887,0.9689,0.886,0.0951,12.443,1.221
+ytma12_010804_benign3_ccd.tif,Benign,ytma12_010804,Global Binary Thresholding,0.31,0.0183,0.0092,0.02,0.7482,0.011,0.0093,98.606,1.221
+ytma12_010804_benign3_ccd.tif,Benign,ytma12_010804,Inverse Binary Thresholding,0.38,0.2098,0.1172,0.9188,0.8825,0.9192,0.119,9.056,1.221
+ytma12_010804_benign3_ccd.tif,Benign,ytma12_010804,Adaptive Mean Thresholding,2.7,0.1426,0.0768,0.8584,0.9644,0.8571,0.077,15.296,1.221
+ytma12_010804_benign3_ccd.tif,Benign,ytma12_010804,Adaptive Gaussian Thresholding,12.92,0.1554,0.0843,0.8788,0.9131,0.8784,0.0849,13.131,1.221
+ytma12_010804_benign3_ccd.tif,Benign,ytma12_010804,K-Means Clustering,300.29,0.1979,0.1098,0.9086,0.9237,0.9084,0.1108,10.18,1.221
+ytma12_010804_benign3_ccd.tif,Benign,ytma12_010804,Watershed (Distance Transform),74.6,0.178,0.0977,0.9215,0.6964,0.9242,0.1021,8.334,1.221
+ytma12_010804_benign3_ccd.tif,Benign,ytma12_010804,Active Contour (Chan-Vese),1228.02,0.1704,0.0932,0.8918,0.9101,0.8916,0.094,11.822,1.221
+ytma12_010804_malignant1_ccd.tif,Malignant,ytma12_010804,Otsu Automatic Thresholding,0.68,0.157,0.0852,0.8198,0.9052,0.8182,0.086,19.524,1.854
+ytma12_010804_malignant1_ccd.tif,Malignant,ytma12_010804,Global Binary Thresholding,0.21,0.0365,0.0186,0.0209,1.0,0.0024,0.0186,99.767,1.854
+ytma12_010804_malignant1_ccd.tif,Malignant,ytma12_010804,Inverse Binary Thresholding,0.19,0.1609,0.0875,0.9277,0.3739,0.9382,0.1025,6.762,1.854
+ytma12_010804_malignant1_ccd.tif,Malignant,ytma12_010804,Adaptive Mean Thresholding,1.08,0.1303,0.0697,0.7949,0.8283,0.7943,0.0707,21.723,1.854
+ytma12_010804_malignant1_ccd.tif,Malignant,ytma12_010804,Adaptive Gaussian Thresholding,6.5,0.1389,0.0747,0.8249,0.7622,0.826,0.0764,18.486,1.854
+ytma12_010804_malignant1_ccd.tif,Malignant,ytma12_010804,K-Means Clustering,218.6,0.1907,0.1054,0.8885,0.7086,0.8919,0.1102,11.926,1.854
+ytma12_010804_malignant1_ccd.tif,Malignant,ytma12_010804,Watershed (Distance Transform),52.56,0.1827,0.1005,0.8587,0.8518,0.8588,0.1023,15.434,1.854
+ytma12_010804_malignant1_ccd.tif,Malignant,ytma12_010804,Active Contour (Chan-Vese),617.4,0.1654,0.0902,0.8453,0.8268,0.8457,0.0919,16.681,1.854
+ytma12_010804_malignant2_ccd.tif,Malignant,ytma12_010804,Otsu Automatic Thresholding,0.4,0.0975,0.0512,0.7718,0.9462,0.7695,0.0514,23.986,1.303
+ytma12_010804_malignant2_ccd.tif,Malignant,ytma12_010804,Global Binary Thresholding,0.3,0.0256,0.013,0.0163,0.9929,0.0034,0.013,99.654,1.303
+ytma12_010804_malignant2_ccd.tif,Malignant,ytma12_010804,Inverse Binary Thresholding,0.16,0.1563,0.0848,0.9183,0.5805,0.9228,0.0903,8.375,1.303
+ytma12_010804_malignant2_ccd.tif,Malignant,ytma12_010804,Adaptive Mean Thresholding,1.09,0.0911,0.0477,0.7538,0.9473,0.7513,0.0479,25.784,1.303
+ytma12_010804_malignant2_ccd.tif,Malignant,ytma12_010804,Adaptive Gaussian Thresholding,5.85,0.0968,0.0508,0.7867,0.877,0.7856,0.0512,22.307,1.303
+ytma12_010804_malignant2_ccd.tif,Malignant,ytma12_010804,K-Means Clustering,190.44,0.1159,0.0615,0.8337,0.8367,0.8337,0.0623,17.508,1.303
+ytma12_010804_malignant2_ccd.tif,Malignant,ytma12_010804,Watershed (Distance Transform),58.83,0.1246,0.0664,0.8392,0.8783,0.8387,0.0671,17.063,1.303
+ytma12_010804_malignant2_ccd.tif,Malignant,ytma12_010804,Active Contour (Chan-Vese),648.76,0.0951,0.0499,0.7837,0.8729,0.7825,0.0503,22.604,1.303
+ytma12_010804_malignant3_ccd.tif,Malignant,ytma12_010804,Otsu Automatic Thresholding,0.44,0.1713,0.0937,0.9015,0.9635,0.9008,0.094,10.83,1.056
+ytma12_010804_malignant3_ccd.tif,Malignant,ytma12_010804,Global Binary Thresholding,0.32,0.0201,0.0101,0.0117,0.9574,0.0016,0.0101,99.793,1.056
+ytma12_010804_malignant3_ccd.tif,Malignant,ytma12_010804,Inverse Binary Thresholding,0.2,0.2001,0.1112,0.9349,0.7712,0.9366,0.1149,7.087,1.056
+ytma12_010804_malignant3_ccd.tif,Malignant,ytma12_010804,Adaptive Mean Thresholding,1.03,0.124,0.0661,0.868,0.8847,0.8678,0.0667,14.014,1.056
+ytma12_010804_malignant3_ccd.tif,Malignant,ytma12_010804,Adaptive Gaussian Thresholding,4.95,0.1364,0.0732,0.8888,0.8309,0.8894,0.0743,11.817,1.056
+ytma12_010804_malignant3_ccd.tif,Malignant,ytma12_010804,K-Means Clustering,157.2,0.198,0.1099,0.9263,0.8613,0.927,0.1119,8.133,1.056
+ytma12_010804_malignant3_ccd.tif,Malignant,ytma12_010804,Watershed (Distance Transform),30.54,0.1372,0.0737,0.9168,0.6262,0.9199,0.0771,8.584,1.056
+ytma12_010804_malignant3_ccd.tif,Malignant,ytma12_010804,Active Contour (Chan-Vese),511.97,0.1668,0.091,0.906,0.8909,0.9062,0.092,10.226,1.056
+ytma23_022103_benign1_ccd.tif,Benign,ytma23_022103,Otsu Automatic Thresholding,1.56,0.1137,0.0603,0.8471,0.9637,0.8459,0.0604,16.229,1.017
+ytma23_022103_benign1_ccd.tif,Benign,ytma23_022103,Global Binary Thresholding,0.3,0.0204,0.0103,0.0212,1.0,0.0112,0.0103,98.893,1.017
+ytma23_022103_benign1_ccd.tif,Benign,ytma23_022103,Inverse Binary Thresholding,0.22,0.1381,0.0742,0.8923,0.8482,0.8927,0.0752,11.48,1.017
+ytma23_022103_benign1_ccd.tif,Benign,ytma23_022103,Adaptive Mean Thresholding,1.15,0.0781,0.0406,0.776,0.9324,0.7744,0.0408,23.279,1.017
+ytma23_022103_benign1_ccd.tif,Benign,ytma23_022103,Adaptive Gaussian Thresholding,6.51,0.0822,0.0428,0.7979,0.889,0.797,0.0431,21.003,1.017
+ytma23_022103_benign1_ccd.tif,Benign,ytma23_022103,K-Means Clustering,314.54,0.1339,0.0717,0.8829,0.8894,0.8828,0.0724,12.503,1.017
+ytma23_022103_benign1_ccd.tif,Benign,ytma23_022103,Watershed (Distance Transform),85.06,0.1338,0.0717,0.8749,0.9496,0.8741,0.072,13.424,1.017
+ytma23_022103_benign1_ccd.tif,Benign,ytma23_022103,Active Contour (Chan-Vese),1028.26,0.1151,0.0611,0.8612,0.8877,0.8609,0.0616,14.671,1.017
+ytma23_022103_benign2_ccd.tif,Benign,ytma23_022103,Otsu Automatic Thresholding,0.42,0.1565,0.0849,0.8478,0.9665,0.846,0.0851,16.588,1.461
+ytma23_022103_benign2_ccd.tif,Benign,ytma23_022103,Global Binary Thresholding,0.21,0.0293,0.0148,0.0302,1.0,0.0158,0.0148,98.443,1.461
+ytma23_022103_benign2_ccd.tif,Benign,ytma23_022103,Inverse Binary Thresholding,0.27,0.184,0.1013,0.8904,0.8455,0.8911,0.1032,11.968,1.461
+ytma23_022103_benign2_ccd.tif,Benign,ytma23_022103,Adaptive Mean Thresholding,1.05,0.1235,0.0658,0.8029,0.9507,0.8007,0.0661,21.028,1.461
+ytma23_022103_benign2_ccd.tif,Benign,ytma23_022103,Adaptive Gaussian Thresholding,7.2,0.1247,0.0665,0.8186,0.8841,0.8177,0.0671,19.259,1.461
+ytma23_022103_benign2_ccd.tif,Benign,ytma23_022103,K-Means Clustering,202.59,0.1804,0.0992,0.8828,0.8827,0.8828,0.1005,12.837,1.461
+ytma23_022103_benign2_ccd.tif,Benign,ytma23_022103,Watershed (Distance Transform),52.43,0.1689,0.0922,0.8668,0.926,0.8659,0.0929,14.566,1.461
+ytma23_022103_benign2_ccd.tif,Benign,ytma23_022103,Active Contour (Chan-Vese),760.76,0.161,0.0875,0.8677,0.8682,0.8677,0.0887,14.303,1.461
+ytma23_022103_benign3_ccd.tif,Benign,ytma23_022103,Otsu Automatic Thresholding,0.47,0.1842,0.1014,0.8577,0.9629,0.8559,0.1018,15.778,1.668
+ytma23_022103_benign3_ccd.tif,Benign,ytma23_022103,Global Binary Thresholding,0.17,0.0331,0.0168,0.0241,1.0,0.0075,0.0168,99.263,1.668
+ytma23_022103_benign3_ccd.tif,Benign,ytma23_022103,Inverse Binary Thresholding,0.17,0.2451,0.1396,0.9166,0.8114,0.9184,0.1443,9.381,1.668
+ytma23_022103_benign3_ccd.tif,Benign,ytma23_022103,Adaptive Mean Thresholding,1.06,0.1746,0.0957,0.8511,0.9441,0.8495,0.0962,16.373,1.668
+ytma23_022103_benign3_ccd.tif,Benign,ytma23_022103,Adaptive Gaussian Thresholding,10.43,0.1836,0.1011,0.8665,0.8998,0.8659,0.1022,14.685,1.668
+ytma23_022103_benign3_ccd.tif,Benign,ytma23_022103,K-Means Clustering,157.39,0.2381,0.1351,0.9081,0.8609,0.9089,0.1381,10.398,1.668
+ytma23_022103_benign3_ccd.tif,Benign,ytma23_022103,Watershed (Distance Transform),42.3,0.1972,0.1094,0.8847,0.8485,0.8854,0.1116,12.688,1.668
+ytma23_022103_benign3_ccd.tif,Benign,ytma23_022103,Active Contour (Chan-Vese),516.88,0.183,0.1007,0.8673,0.8908,0.8669,0.102,14.574,1.668
+ytma23_022103_malignant1_ccd.tif,Malignant,ytma23_022103,Otsu Automatic Thresholding,0.56,0.0757,0.0393,0.6056,0.9717,0.5994,0.0394,41.008,1.661
+ytma23_022103_malignant1_ccd.tif,Malignant,ytma23_022103,Global Binary Thresholding,0.18,0.0341,0.0173,0.0589,1.0,0.043,0.0173,95.767,1.661
+ytma23_022103_malignant1_ccd.tif,Malignant,ytma23_022103,Inverse Binary Thresholding,0.16,0.11,0.0582,0.7948,0.7633,0.7953,0.0593,21.396,1.661
+ytma23_022103_malignant1_ccd.tif,Malignant,ytma23_022103,Adaptive Mean Thresholding,1.31,0.0868,0.0454,0.6871,0.8954,0.6836,0.0456,32.6,1.661
+ytma23_022103_malignant1_ccd.tif,Malignant,ytma23_022103,Adaptive Gaussian Thresholding,4.77,0.0793,0.0413,0.7215,0.7215,0.7215,0.0419,28.585,1.661
+ytma23_022103_malignant1_ccd.tif,Malignant,ytma23_022103,K-Means Clustering,191.83,0.1035,0.0546,0.7601,0.8333,0.7589,0.0552,25.093,1.661
+ytma23_022103_malignant1_ccd.tif,Malignant,ytma23_022103,Watershed (Distance Transform),62.12,0.0872,0.0456,0.7378,0.7538,0.7375,0.0463,27.062,1.661
+ytma23_022103_malignant1_ccd.tif,Malignant,ytma23_022103,Active Contour (Chan-Vese),1185.26,0.0817,0.0426,0.6511,0.9337,0.6464,0.0427,36.326,1.661
+ytma23_022103_malignant2_ccd.tif,Malignant,ytma23_022103,Otsu Automatic Thresholding,0.62,0.1336,0.0716,0.84,0.9585,0.8384,0.0718,17.182,1.287
+ytma23_022103_malignant2_ccd.tif,Malignant,ytma23_022103,Global Binary Thresholding,0.26,0.0259,0.0131,0.0327,1.0,0.0201,0.0131,98.019,1.287
+ytma23_022103_malignant2_ccd.tif,Malignant,ytma23_022103,Inverse Binary Thresholding,0.35,0.1723,0.0943,0.8982,0.8231,0.8992,0.0962,11.007,1.287
+ytma23_022103_malignant2_ccd.tif,Malignant,ytma23_022103,Adaptive Mean Thresholding,2.64,0.1118,0.0592,0.8136,0.9112,0.8124,0.0595,19.694,1.287
+ytma23_022103_malignant2_ccd.tif,Malignant,ytma23_022103,Adaptive Gaussian Thresholding,12.66,0.1149,0.061,0.8331,0.8421,0.833,0.0617,17.572,1.287
+ytma23_022103_malignant2_ccd.tif,Malignant,ytma23_022103,K-Means Clustering,405.45,0.1663,0.0907,0.8856,0.8871,0.8856,0.0918,12.436,1.287
+ytma23_022103_malignant2_ccd.tif,Malignant,ytma23_022103,Watershed (Distance Transform),61.63,0.1612,0.0877,0.8968,0.7705,0.8985,0.09,11.012,1.287
+ytma23_022103_malignant2_ccd.tif,Malignant,ytma23_022103,Active Contour (Chan-Vese),1152.52,0.1418,0.0763,0.8577,0.9137,0.8569,0.0768,15.298,1.287
+ytma23_022103_malignant3_ccd.tif,Malignant,ytma23_022103,Otsu Automatic Thresholding,1.31,0.0852,0.0445,0.6598,0.9691,0.6547,0.0445,35.553,1.634
+ytma23_022103_malignant3_ccd.tif,Malignant,ytma23_022103,Global Binary Thresholding,0.38,0.0329,0.0167,0.0377,1.0,0.0217,0.0167,97.865,1.634
+ytma23_022103_malignant3_ccd.tif,Malignant,ytma23_022103,Inverse Binary Thresholding,0.47,0.1191,0.0633,0.7924,0.8585,0.7913,0.064,21.929,1.634
+ytma23_022103_malignant3_ccd.tif,Malignant,ytma23_022103,Adaptive Mean Thresholding,5.88,0.0817,0.0426,0.6696,0.8991,0.6658,0.0428,34.34,1.634
+ytma23_022103_malignant3_ccd.tif,Malignant,ytma23_022103,Adaptive Gaussian Thresholding,15.69,0.0812,0.0423,0.6888,0.8412,0.6862,0.0426,32.24,1.634
+ytma23_022103_malignant3_ccd.tif,Malignant,ytma23_022103,K-Means Clustering,284.13,0.1212,0.0645,0.8061,0.8179,0.8059,0.0654,20.431,1.634
+ytma23_022103_malignant3_ccd.tif,Malignant,ytma23_022103,Watershed (Distance Transform),125.64,0.101,0.0532,0.7259,0.9419,0.7223,0.0533,28.858,1.634
+ytma23_022103_malignant3_ccd.tif,Malignant,ytma23_022103,Active Contour (Chan-Vese),1277.44,0.0909,0.0476,0.6989,0.9213,0.6952,0.0478,31.487,1.634
+ytma49_042003_benign1_ccd.tif,Benign,ytma49_042003,Otsu Automatic Thresholding,0.94,0.1013,0.0533,0.7137,0.9627,0.7095,0.0534,30.175,1.675
+ytma49_042003_benign1_ccd.tif,Benign,ytma49_042003,Global Binary Thresholding,0.44,0.0333,0.0169,0.0262,1.0,0.0096,0.0169,99.054,1.675
+ytma49_042003_benign1_ccd.tif,Benign,ytma49_042003,Inverse Binary Thresholding,0.33,0.1355,0.0727,0.8456,0.722,0.8477,0.0747,16.181,1.675
+ytma49_042003_benign1_ccd.tif,Benign,ytma49_042003,Adaptive Mean Thresholding,2.77,0.1056,0.0558,0.7322,0.9442,0.7286,0.0559,28.268,1.675
+ytma49_042003_benign1_ccd.tif,Benign,ytma49_042003,Adaptive Gaussian Thresholding,10.72,0.1051,0.0555,0.7463,0.8897,0.7439,0.0559,26.675,1.675
+ytma49_042003_benign1_ccd.tif,Benign,ytma49_042003,K-Means Clustering,299.85,0.1351,0.0724,0.836,0.7646,0.8372,0.0741,17.291,1.675
+ytma49_042003_benign1_ccd.tif,Benign,ytma49_042003,Watershed (Distance Transform),104.99,0.117,0.0621,0.7792,0.8728,0.7777,0.0627,23.324,1.675
+ytma49_042003_benign1_ccd.tif,Benign,ytma49_042003,Active Contour (Chan-Vese),1204.32,0.1068,0.0564,0.7575,0.8652,0.7557,0.0569,25.47,1.675
+ytma49_042003_benign2_ccd.tif,Benign,ytma49_042003,Otsu Automatic Thresholding,1.06,0.1046,0.0552,0.8262,0.9705,0.8246,0.0553,18.368,1.046
+ytma49_042003_benign2_ccd.tif,Benign,ytma49_042003,Global Binary Thresholding,0.42,0.0207,0.0105,0.0128,1.0,0.0024,0.0105,99.764,1.046
+ytma49_042003_benign2_ccd.tif,Benign,ytma49_042003,Inverse Binary Thresholding,0.29,0.1792,0.0984,0.9535,0.486,0.9584,0.1099,4.625,1.046
+ytma49_042003_benign2_ccd.tif,Benign,ytma49_042003,Adaptive Mean Thresholding,2.76,0.0962,0.0505,0.8182,0.9252,0.8171,0.0507,19.069,1.046
+ytma49_042003_benign2_ccd.tif,Benign,ytma49_042003,Adaptive Gaussian Thresholding,11.64,0.1026,0.0541,0.8432,0.857,0.8431,0.0546,16.424,1.046
+ytma49_042003_benign2_ccd.tif,Benign,ytma49_042003,K-Means Clustering,290.5,0.1886,0.1041,0.9315,0.7615,0.9333,0.1076,7.399,1.046
+ytma49_042003_benign2_ccd.tif,Benign,ytma49_042003,Watershed (Distance Transform),82.55,0.1382,0.0742,0.8803,0.9172,0.8799,0.0747,12.839,1.046
+ytma49_042003_benign2_ccd.tif,Benign,ytma49_042003,Active Contour (Chan-Vese),908.49,0.1182,0.0628,0.8618,0.8856,0.8616,0.0633,14.622,1.046
+ytma49_042003_benign3_ccd.tif,Benign,ytma49_042003,Otsu Automatic Thresholding,0.48,0.1284,0.0686,0.8088,0.9056,0.8073,0.0691,20.376,1.554
+ytma49_042003_benign3_ccd.tif,Benign,ytma49_042003,Global Binary Thresholding,0.19,0.0307,0.0156,0.0199,1.0,0.0044,0.0156,99.563,1.554
+ytma49_042003_benign3_ccd.tif,Benign,ytma49_042003,Inverse Binary Thresholding,0.18,0.1293,0.0691,0.8967,0.4935,0.903,0.0744,10.314,1.554
+ytma49_042003_benign3_ccd.tif,Benign,ytma49_042003,Adaptive Mean Thresholding,1.5,0.1044,0.0551,0.7731,0.8506,0.7719,0.0556,23.782,1.554
+ytma49_042003_benign3_ccd.tif,Benign,ytma49_042003,Adaptive Gaussian Thresholding,12.9,0.104,0.0549,0.791,0.7806,0.7912,0.0557,21.769,1.554
+ytma49_042003_benign3_ccd.tif,Benign,ytma49_042003,K-Means Clustering,199.48,0.1364,0.0732,0.8759,0.6304,0.8798,0.0765,12.812,1.554
+ytma49_042003_benign3_ccd.tif,Benign,ytma49_042003,Watershed (Distance Transform),45.72,0.1259,0.0672,0.8365,0.7579,0.8377,0.0687,17.155,1.554
+ytma49_042003_benign3_ccd.tif,Benign,ytma49_042003,Active Contour (Chan-Vese),602.42,0.1325,0.071,0.8394,0.7891,0.8402,0.0723,16.959,1.554
+ytma49_042003_malignant1_ccd.tif,Malignant,ytma49_042003,Otsu Automatic Thresholding,0.41,0.0812,0.0423,0.6373,0.9617,0.6318,0.0424,37.804,1.665
+ytma49_042003_malignant1_ccd.tif,Malignant,ytma49_042003,Global Binary Thresholding,0.2,0.0328,0.0167,0.0189,1.0,0.0023,0.0167,99.775,1.665
+ytma49_042003_malignant1_ccd.tif,Malignant,ytma49_042003,Inverse Binary Thresholding,0.27,0.1228,0.0654,0.9472,0.2221,0.9595,0.0849,4.357,1.665
+ytma49_042003_malignant1_ccd.tif,Malignant,ytma49_042003,Adaptive Mean Thresholding,0.98,0.0927,0.0486,0.7679,0.7119,0.7689,0.0496,23.912,1.665
+ytma49_042003_malignant1_ccd.tif,Malignant,ytma49_042003,Adaptive Gaussian Thresholding,8.05,0.0854,0.0446,0.7936,0.5784,0.7972,0.0461,20.906,1.665
+ytma49_042003_malignant1_ccd.tif,Malignant,ytma49_042003,K-Means Clustering,213.74,0.1284,0.0686,0.8875,0.4976,0.8941,0.0737,11.243,1.665
+ytma49_042003_malignant1_ccd.tif,Malignant,ytma49_042003,Watershed (Distance Transform),58.27,0.1093,0.0578,0.7698,0.848,0.7684,0.0584,24.184,1.665
+ytma49_042003_malignant1_ccd.tif,Malignant,ytma49_042003,Active Contour (Chan-Vese),659.22,0.0831,0.0434,0.6511,0.9495,0.6461,0.0435,36.385,1.665
+ytma49_042003_malignant2_ccd.tif,Malignant,ytma49_042003,Otsu Automatic Thresholding,0.55,0.0678,0.0351,0.6963,0.9458,0.6934,0.0352,31.411,1.168
+ytma49_042003_malignant2_ccd.tif,Malignant,ytma49_042003,Global Binary Thresholding,0.31,0.0231,0.0117,0.014,1.0,0.0023,0.0117,99.773,1.168
+ytma49_042003_malignant2_ccd.tif,Malignant,ytma49_042003,Inverse Binary Thresholding,0.19,0.1571,0.0852,0.957,0.3425,0.9643,0.1019,3.927,1.168
+ytma49_042003_malignant2_ccd.tif,Malignant,ytma49_042003,Adaptive Mean Thresholding,1.0,0.0894,0.0468,0.7876,0.892,0.7864,0.0471,22.151,1.168
+ytma49_042003_malignant2_ccd.tif,Malignant,ytma49_042003,Adaptive Gaussian Thresholding,5.1,0.0945,0.0496,0.8107,0.8455,0.8103,0.05,19.738,1.168
+ytma49_042003_malignant2_ccd.tif,Malignant,ytma49_042003,K-Means Clustering,207.14,0.1353,0.0725,0.8908,0.7312,0.8927,0.0745,11.464,1.168
+ytma49_042003_malignant2_ccd.tif,Malignant,ytma49_042003,Watershed (Distance Transform),76.85,0.0965,0.0507,0.7943,0.9397,0.7926,0.0508,21.596,1.168
+ytma49_042003_malignant2_ccd.tif,Malignant,ytma49_042003,Active Contour (Chan-Vese),664.09,0.0651,0.0336,0.6906,0.9215,0.6879,0.0337,31.921,1.168
+ytma49_042003_malignant3_ccd.tif,Malignant,ytma49_042003,Otsu Automatic Thresholding,0.4,0.0943,0.0495,0.7556,0.8961,0.7536,0.0498,25.567,1.421
+ytma49_042003_malignant3_ccd.tif,Malignant,ytma49_042003,Global Binary Thresholding,0.16,0.028,0.0142,0.015,1.0,0.0008,0.0142,99.924,1.421
+ytma49_042003_malignant3_ccd.tif,Malignant,ytma49_042003,Inverse Binary Thresholding,0.21,0.1294,0.0692,0.9739,0.1363,0.986,0.1232,1.572,1.421
+ytma49_042003_malignant3_ccd.tif,Malignant,ytma49_042003,Adaptive Mean Thresholding,0.99,0.0907,0.0475,0.783,0.7623,0.7833,0.0482,22.445,1.421
+ytma49_042003_malignant3_ccd.tif,Malignant,ytma49_042003,Adaptive Gaussian Thresholding,6.71,0.0917,0.0481,0.8203,0.6386,0.8229,0.0494,18.363,1.421
+ytma49_042003_malignant3_ccd.tif,Malignant,ytma49_042003,K-Means Clustering,211.76,0.1468,0.0792,0.9097,0.5469,0.9149,0.0848,9.164,1.421
+ytma49_042003_malignant3_ccd.tif,Malignant,ytma49_042003,Watershed (Distance Transform),49.84,0.1112,0.0589,0.8488,0.6657,0.8514,0.0606,15.593,1.421
+ytma49_042003_malignant3_ccd.tif,Malignant,ytma49_042003,Active Contour (Chan-Vese),636.34,0.0957,0.0502,0.7663,0.8702,0.7648,0.0506,24.417,1.421
+ytma49_042203_benign1_ccd.tif,Benign,ytma49_042203,Otsu Automatic Thresholding,0.47,0.1693,0.0925,0.816,0.9946,0.8126,0.0925,20.26,1.885
+ytma49_042203_benign1_ccd.tif,Benign,ytma49_042203,Global Binary Thresholding,0.17,0.0371,0.0189,0.0224,1.0,0.0036,0.0189,99.643,1.885
+ytma49_042203_benign1_ccd.tif,Benign,ytma49_042203,Inverse Binary Thresholding,0.18,0.2413,0.1372,0.8866,0.957,0.8852,0.1381,13.066,1.885
+ytma49_042203_benign1_ccd.tif,Benign,ytma49_042203,Adaptive Mean Thresholding,1.05,0.1573,0.0854,0.803,0.9753,0.7997,0.0855,21.492,1.885
+ytma49_042203_benign1_ccd.tif,Benign,ytma49_042203,Adaptive Gaussian Thresholding,5.19,0.1669,0.0911,0.8216,0.9478,0.8192,0.0915,19.524,1.885
+ytma49_042203_benign1_ccd.tif,Benign,ytma49_042203,K-Means Clustering,175.86,0.2494,0.1425,0.8933,0.9404,0.8924,0.1438,12.33,1.885
+ytma49_042203_benign1_ccd.tif,Benign,ytma49_042203,Watershed (Distance Transform),44.65,0.1752,0.096,0.8362,0.9227,0.8345,0.0968,17.973,1.885
+ytma49_042203_benign1_ccd.tif,Benign,ytma49_042203,Active Contour (Chan-Vese),635.98,0.1714,0.0938,0.827,0.9494,0.8247,0.0942,18.993,1.885
+ytma49_042203_benign2_ccd.tif,Benign,ytma49_042203,Otsu Automatic Thresholding,0.42,0.0982,0.0516,0.6709,0.9988,0.6649,0.0516,34.702,1.794
+ytma49_042203_benign2_ccd.tif,Benign,ytma49_042203,Global Binary Thresholding,0.21,0.0353,0.0179,0.0183,1.0,0.0004,0.0179,99.963,1.794
+ytma49_042203_benign2_ccd.tif,Benign,ytma49_042203,Inverse Binary Thresholding,0.28,0.3951,0.2462,0.9503,0.9048,0.9511,0.2528,6.422,1.794
+ytma49_042203_benign2_ccd.tif,Benign,ytma49_042203,Adaptive Mean Thresholding,2.15,0.1143,0.0606,0.7498,0.8999,0.7471,0.061,26.454,1.794
+ytma49_042203_benign2_ccd.tif,Benign,ytma49_042203,Adaptive Gaussian Thresholding,8.19,0.1235,0.0658,0.7853,0.8429,0.7842,0.0666,22.701,1.794
+ytma49_042203_benign2_ccd.tif,Benign,ytma49_042203,K-Means Clustering,184.18,0.3455,0.2088,0.9351,0.9555,0.9347,0.2109,8.129,1.794
+ytma49_042203_benign2_ccd.tif,Benign,ytma49_042203,Watershed (Distance Transform),52.36,0.1958,0.1085,0.8539,0.9913,0.8514,0.1086,16.372,1.794
+ytma49_042203_benign2_ccd.tif,Benign,ytma49_042203,Active Contour (Chan-Vese),637.98,0.1047,0.0552,0.6948,0.9943,0.6893,0.0552,32.295,1.794
+ytma49_042203_benign3_ccd.tif,Benign,ytma49_042203,Otsu Automatic Thresholding,1.0,0.1297,0.0693,0.8737,0.9975,0.8725,0.0693,13.573,0.943
+ytma49_042203_benign3_ccd.tif,Benign,ytma49_042203,Global Binary Thresholding,0.23,0.0187,0.0094,0.0108,1.0,0.0014,0.0094,99.859,0.943
+ytma49_042203_benign3_ccd.tif,Benign,ytma49_042203,Inverse Binary Thresholding,0.18,0.2219,0.1248,0.9362,0.9638,0.936,0.1254,7.251,0.943
+ytma49_042203_benign3_ccd.tif,Benign,ytma49_042203,Adaptive Mean Thresholding,1.33,0.0885,0.0463,0.8146,0.9544,0.8133,0.0464,19.397,0.943
+ytma49_042203_benign3_ccd.tif,Benign,ytma49_042203,Adaptive Gaussian Thresholding,5.5,0.1036,0.0546,0.8477,0.9327,0.8469,0.0548,16.049,0.943
+ytma49_042203_benign3_ccd.tif,Benign,ytma49_042203,K-Means Clustering,170.3,0.2219,0.1248,0.9362,0.9638,0.936,0.1254,7.251,0.943
+ytma49_042203_benign3_ccd.tif,Benign,ytma49_042203,Watershed (Distance Transform),33.04,0.1519,0.0822,0.9043,0.9082,0.9043,0.0829,10.34,0.943
+ytma49_042203_benign3_ccd.tif,Benign,ytma49_042203,Active Contour (Chan-Vese),473.74,0.1412,0.076,0.8881,0.9747,0.8873,0.0761,12.081,0.943
+ytma49_042203_malignant1_ccd.tif,Malignant,ytma49_042203,Otsu Automatic Thresholding,0.4,0.0851,0.0445,0.7273,0.956,0.7242,0.0446,28.485,1.328
+ytma49_042203_malignant1_ccd.tif,Malignant,ytma49_042203,Global Binary Thresholding,0.21,0.0266,0.0135,0.0297,1.0,0.0167,0.0135,98.356,1.328
+ytma49_042203_malignant1_ccd.tif,Malignant,ytma49_042203,Inverse Binary Thresholding,0.41,0.1182,0.0628,0.8488,0.7635,0.8499,0.0641,15.824,1.328
+ytma49_042203_malignant1_ccd.tif,Malignant,ytma49_042203,Adaptive Mean Thresholding,1.93,0.084,0.0439,0.725,0.9501,0.722,0.044,28.694,1.328
+ytma49_042203_malignant1_ccd.tif,Malignant,ytma49_042203,Adaptive Gaussian Thresholding,4.92,0.0916,0.048,0.7584,0.9176,0.7563,0.0482,25.268,1.328
+ytma49_042203_malignant1_ccd.tif,Malignant,ytma49_042203,K-Means Clustering,174.27,0.1081,0.0572,0.8122,0.8577,0.8115,0.0577,19.735,1.328
+ytma49_042203_malignant1_ccd.tif,Malignant,ytma49_042203,Watershed (Distance Transform),49.84,0.0772,0.0401,0.821,0.5638,0.8245,0.0414,18.069,1.328
+ytma49_042203_malignant1_ccd.tif,Malignant,ytma49_042203,Active Contour (Chan-Vese),547.8,0.0877,0.0458,0.7526,0.8952,0.7507,0.0461,25.789,1.328
+ytma49_042203_malignant2_ccd.tif,Malignant,ytma49_042203,Otsu Automatic Thresholding,0.42,0.0387,0.0197,0.5371,0.9994,0.5328,0.0197,47.218,0.932
+ytma49_042203_malignant2_ccd.tif,Malignant,ytma49_042203,Global Binary Thresholding,0.18,0.017,0.0086,0.0241,0.906,0.0158,0.0086,98.351,0.932
+ytma49_042203_malignant2_ccd.tif,Malignant,ytma49_042203,Inverse Binary Thresholding,0.2,0.114,0.0604,0.8623,0.9504,0.8615,0.0606,14.607,0.932
+ytma49_042203_malignant2_ccd.tif,Malignant,ytma49_042203,Adaptive Mean Thresholding,0.97,0.0688,0.0356,0.7612,0.9465,0.7594,0.0357,24.715,0.932
+ytma49_042203_malignant2_ccd.tif,Malignant,ytma49_042203,Adaptive Gaussian Thresholding,6.67,0.0728,0.0378,0.7833,0.9125,0.7821,0.0379,22.436,0.932
+ytma49_042203_malignant2_ccd.tif,Malignant,ytma49_042203,K-Means Clustering,266.41,0.1219,0.0649,0.8739,0.9393,0.8733,0.0652,13.427,0.932
+ytma49_042203_malignant2_ccd.tif,Malignant,ytma49_042203,Watershed (Distance Transform),56.45,0.0517,0.0266,0.7158,0.8319,0.7147,0.0267,29.04,0.932
+ytma49_042203_malignant2_ccd.tif,Malignant,ytma49_042203,Active Contour (Chan-Vese),788.42,0.0369,0.0188,0.5178,0.9919,0.5133,0.0188,49.136,0.932
+ytma49_042203_malignant3_ccd.tif,Malignant,ytma49_042203,Otsu Automatic Thresholding,0.44,0.0564,0.029,0.5181,0.9994,0.5111,0.029,49.631,1.442
+ytma49_042203_malignant3_ccd.tif,Malignant,ytma49_042203,Global Binary Thresholding,0.21,0.0285,0.0145,0.0175,1.0,0.0031,0.0145,99.692,1.442
+ytma49_042203_malignant3_ccd.tif,Malignant,ytma49_042203,Inverse Binary Thresholding,0.23,0.2486,0.1419,0.9457,0.6227,0.9504,0.1553,5.781,1.442
+ytma49_042203_malignant3_ccd.tif,Malignant,ytma49_042203,Adaptive Mean Thresholding,1.3,0.104,0.0549,0.7817,0.8787,0.7803,0.0553,22.918,1.442
+ytma49_042203_malignant3_ccd.tif,Malignant,ytma49_042203,Adaptive Gaussian Thresholding,8.22,0.1172,0.0623,0.8216,0.8213,0.8216,0.0631,18.765,1.442
+ytma49_042203_malignant3_ccd.tif,Malignant,ytma49_042203,K-Means Clustering,176.2,0.1988,0.1104,0.8971,0.8856,0.8972,0.112,11.404,1.442
+ytma49_042203_malignant3_ccd.tif,Malignant,ytma49_042203,Watershed (Distance Transform),82.15,0.066,0.0341,0.5923,0.9987,0.5863,0.0341,42.211,1.442
+ytma49_042203_malignant3_ccd.tif,Malignant,ytma49_042203,Active Contour (Chan-Vese),591.03,0.0545,0.028,0.5024,0.9956,0.4952,0.028,51.189,1.442
+ytma49_042403_benign1_ccd.tif,Benign,ytma49_042403,Otsu Automatic Thresholding,1.07,0.1812,0.0996,0.8481,0.9804,0.8458,0.0998,16.842,1.715
+ytma49_042403_benign1_ccd.tif,Benign,ytma49_042403,Global Binary Thresholding,0.41,0.0337,0.0172,0.0174,1.0,0.0002,0.0172,99.975,1.715
+ytma49_042403_benign1_ccd.tif,Benign,ytma49_042403,Inverse Binary Thresholding,0.2,0.2418,0.1375,0.9051,0.8821,0.9055,0.1401,10.796,1.715
+ytma49_042403_benign1_ccd.tif,Benign,ytma49_042403,Adaptive Mean Thresholding,1.66,0.1493,0.0807,0.8316,0.8619,0.831,0.0817,18.085,1.715
+ytma49_042403_benign1_ccd.tif,Benign,ytma49_042403,Adaptive Gaussian Thresholding,4.76,0.1614,0.0878,0.8621,0.7741,0.8636,0.0901,14.73,1.715
+ytma49_042403_benign1_ccd.tif,Benign,ytma49_042403,K-Means Clustering,216.7,0.2099,0.1173,0.8791,0.9364,0.8781,0.1182,13.585,1.715
+ytma49_042403_benign1_ccd.tif,Benign,ytma49_042403,Watershed (Distance Transform),39.37,0.1739,0.0952,0.8716,0.7876,0.8731,0.0977,13.824,1.715
+ytma49_042403_benign1_ccd.tif,Benign,ytma49_042403,Active Contour (Chan-Vese),592.76,0.1811,0.0996,0.8516,0.957,0.8498,0.1,16.407,1.715
+ytma49_042403_benign2_ccd.tif,Benign,ytma49_042403,Otsu Automatic Thresholding,0.42,0.1004,0.0528,0.7925,0.9865,0.7901,0.0529,21.897,1.174
+ytma49_042403_benign2_ccd.tif,Benign,ytma49_042403,Global Binary Thresholding,0.19,0.0234,0.0118,0.0189,1.0,0.0072,0.0118,99.287,1.174
+ytma49_042403_benign2_ccd.tif,Benign,ytma49_042403,Inverse Binary Thresholding,0.19,0.1616,0.0879,0.9104,0.736,0.9125,0.0908,9.516,1.174
+ytma49_042403_benign2_ccd.tif,Benign,ytma49_042403,Adaptive Mean Thresholding,0.99,0.0949,0.0498,0.7971,0.9065,0.7958,0.0501,21.249,1.174
+ytma49_042403_benign2_ccd.tif,Benign,ytma49_042403,Adaptive Gaussian Thresholding,5.06,0.0975,0.0512,0.8101,0.8737,0.8094,0.0516,19.865,1.174
+ytma49_042403_benign2_ccd.tif,Benign,ytma49_042403,K-Means Clustering,184.21,0.1613,0.0877,0.8971,0.8436,0.8977,0.0892,11.1,1.174
+ytma49_042403_benign2_ccd.tif,Benign,ytma49_042403,Watershed (Distance Transform),38.68,0.1201,0.0639,0.8518,0.8616,0.8517,0.0645,15.666,1.174
+ytma49_042403_benign2_ccd.tif,Benign,ytma49_042403,Active Contour (Chan-Vese),525.5,0.119,0.0633,0.8378,0.9336,0.8366,0.0636,17.24,1.174
+ytma49_042403_benign3_ccd.tif,Benign,ytma49_042403,Otsu Automatic Thresholding,0.53,0.164,0.0893,0.8226,0.9875,0.8197,0.0894,19.457,1.762
+ytma49_042403_benign3_ccd.tif,Benign,ytma49_042403,Global Binary Thresholding,0.2,0.0347,0.0177,0.0192,1.0,0.0016,0.0177,99.839,1.762
+ytma49_042403_benign3_ccd.tif,Benign,ytma49_042403,Inverse Binary Thresholding,0.19,0.2528,0.1447,0.9246,0.7241,0.9281,0.1531,8.334,1.762
+ytma49_042403_benign3_ccd.tif,Benign,ytma49_042403,Adaptive Mean Thresholding,1.38,0.1409,0.0758,0.7956,0.9512,0.7928,0.0761,22.029,1.762
+ytma49_042403_benign3_ccd.tif,Benign,ytma49_042403,Adaptive Gaussian Thresholding,4.72,0.1469,0.0793,0.8152,0.903,0.8136,0.0799,19.905,1.762
+ytma49_042403_benign3_ccd.tif,Benign,ytma49_042403,K-Means Clustering,153.45,0.2503,0.143,0.9044,0.9053,0.9044,0.1452,10.988,1.762
+ytma49_042403_benign3_ccd.tif,Benign,ytma49_042403,Watershed (Distance Transform),43.93,0.1976,0.1096,0.8603,0.9763,0.8582,0.1099,15.652,1.762
+ytma49_042403_benign3_ccd.tif,Benign,ytma49_042403,Active Contour (Chan-Vese),516.26,0.1872,0.1033,0.8555,0.9446,0.8539,0.1039,16.018,1.762
+ytma49_042403_malignant1_ccd.tif,Malignant,ytma49_042403,Otsu Automatic Thresholding,0.53,0.0889,0.0465,0.6408,0.9722,0.6347,0.0466,37.623,1.802
+ytma49_042403_malignant1_ccd.tif,Malignant,ytma49_042403,Global Binary Thresholding,0.19,0.0361,0.0184,0.0373,1.0,0.0197,0.0184,98.069,1.802
+ytma49_042403_malignant1_ccd.tif,Malignant,ytma49_042403,Inverse Binary Thresholding,0.2,0.1499,0.081,0.837,0.7977,0.8377,0.0827,17.376,1.802
+ytma49_042403_malignant1_ccd.tif,Malignant,ytma49_042403,Adaptive Mean Thresholding,0.96,0.1079,0.0571,0.7295,0.9082,0.7262,0.0574,28.521,1.802
+ytma49_042403_malignant1_ccd.tif,Malignant,ytma49_042403,Adaptive Gaussian Thresholding,5.34,0.1092,0.0578,0.7476,0.859,0.7456,0.0583,26.534,1.802
+ytma49_042403_malignant1_ccd.tif,Malignant,ytma49_042403,K-Means Clustering,185.49,0.1433,0.0772,0.8224,0.8238,0.8224,0.0784,18.922,1.802
+ytma49_042403_malignant1_ccd.tif,Malignant,ytma49_042403,Watershed (Distance Transform),61.14,0.1025,0.054,0.7107,0.9169,0.7069,0.0543,30.436,1.802
+ytma49_042403_malignant1_ccd.tif,Malignant,ytma49_042403,Active Contour (Chan-Vese),567.08,0.0907,0.0475,0.6631,0.933,0.6581,0.0477,35.254,1.802
+ytma49_042403_malignant2_ccd.tif,Malignant,ytma49_042403,Otsu Automatic Thresholding,0.95,0.0909,0.0476,0.6796,0.9238,0.6753,0.0478,33.504,1.733
+ytma49_042403_malignant2_ccd.tif,Malignant,ytma49_042403,Global Binary Thresholding,0.19,0.0354,0.018,0.0571,0.9982,0.0405,0.018,96.014,1.733
+ytma49_042403_malignant2_ccd.tif,Malignant,ytma49_042403,Inverse Binary Thresholding,0.2,0.0923,0.0484,0.8784,0.3569,0.8876,0.053,11.662,1.733
+ytma49_042403_malignant2_ccd.tif,Malignant,ytma49_042403,Adaptive Mean Thresholding,2.56,0.0993,0.0523,0.7277,0.8666,0.7252,0.0527,28.502,1.733
+ytma49_042403_malignant2_ccd.tif,Malignant,ytma49_042403,Adaptive Gaussian Thresholding,4.58,0.102,0.0538,0.7648,0.7711,0.7647,0.0546,24.459,1.733
+ytma49_042403_malignant2_ccd.tif,Malignant,ytma49_042403,K-Means Clustering,245.77,0.1064,0.0562,0.8093,0.6551,0.812,0.0579,19.61,1.733
+ytma49_042403_malignant2_ccd.tif,Malignant,ytma49_042403,Watershed (Distance Transform),53.89,0.0453,0.0232,0.8237,0.2415,0.834,0.025,16.735,1.733
+ytma49_042403_malignant2_ccd.tif,Malignant,ytma49_042403,Active Contour (Chan-Vese),598.07,0.0906,0.0474,0.692,0.8849,0.6886,0.0477,32.135,1.733
+ytma49_042403_malignant3_ccd.tif,Malignant,ytma49_042403,Otsu Automatic Thresholding,0.57,0.1347,0.0722,0.7687,0.9915,0.7646,0.0722,24.914,1.815
+ytma49_042403_malignant3_ccd.tif,Malignant,ytma49_042403,Global Binary Thresholding,0.16,0.036,0.0183,0.0288,1.0,0.0109,0.0183,98.934,1.815
+ytma49_042403_malignant3_ccd.tif,Malignant,ytma49_042403,Inverse Binary Thresholding,0.2,0.2128,0.1191,0.9016,0.7328,0.9047,0.1245,10.688,1.815
+ytma49_042403_malignant3_ccd.tif,Malignant,ytma49_042403,Adaptive Mean Thresholding,1.11,0.1206,0.0642,0.755,0.9255,0.7519,0.0645,26.04,1.815
+ytma49_042403_malignant3_ccd.tif,Malignant,ytma49_042403,Adaptive Gaussian Thresholding,5.58,0.127,0.0678,0.7758,0.8984,0.7735,0.0683,23.869,1.815
+ytma49_042403_malignant3_ccd.tif,Malignant,ytma49_042403,K-Means Clustering,218.2,0.2113,0.1182,0.8838,0.858,0.8843,0.1205,12.922,1.815
+ytma49_042403_malignant3_ccd.tif,Malignant,ytma49_042403,Watershed (Distance Transform),47.37,0.1606,0.0873,0.82,0.9484,0.8177,0.0877,19.623,1.815
+ytma49_042403_malignant3_ccd.tif,Malignant,ytma49_042403,Active Contour (Chan-Vese),510.01,0.1473,0.0795,0.7967,0.968,0.7935,0.0797,22.033,1.815
+ytma49_072303_benign1_ccd.tif,Benign,ytma49_072303,Otsu Automatic Thresholding,0.46,0.1162,0.0617,0.7704,0.9973,0.7669,0.0617,24.468,1.514
+ytma49_072303_benign1_ccd.tif,Benign,ytma49_072303,Global Binary Thresholding,0.2,0.03,0.0152,0.02,1.0,0.0049,0.0152,99.513,1.514
+ytma49_072303_benign1_ccd.tif,Benign,ytma49_072303,Inverse Binary Thresholding,0.51,0.2411,0.1371,0.9083,0.9626,0.9074,0.1378,10.575,1.514
+ytma49_072303_benign1_ccd.tif,Benign,ytma49_072303,Adaptive Mean Thresholding,0.95,0.1249,0.0666,0.7951,0.9656,0.7925,0.0668,21.897,1.514
+ytma49_072303_benign1_ccd.tif,Benign,ytma49_072303,Adaptive Gaussian Thresholding,9.56,0.139,0.0747,0.8232,0.9429,0.8213,0.075,19.023,1.514
+ytma49_072303_benign1_ccd.tif,Benign,ytma49_072303,K-Means Clustering,286.23,0.2586,0.1485,0.9175,0.95,0.917,0.1497,9.608,1.514
+ytma49_072303_benign1_ccd.tif,Benign,ytma49_072303,Watershed (Distance Transform),56.82,0.1859,0.1025,0.8846,0.8698,0.8849,0.1041,12.656,1.514
+ytma49_072303_benign1_ccd.tif,Benign,ytma49_072303,Active Contour (Chan-Vese),489.79,0.118,0.0627,0.7764,0.9881,0.7731,0.0627,23.841,1.514
+ytma49_072303_benign2_ccd.tif,Benign,ytma49_072303,Otsu Automatic Thresholding,0.44,0.094,0.0493,0.6936,0.99,0.6888,0.0494,32.215,1.606
+ytma49_072303_benign2_ccd.tif,Benign,ytma49_072303,Global Binary Thresholding,0.27,0.0318,0.0161,0.0213,1.0,0.0054,0.0161,99.471,1.606
+ytma49_072303_benign2_ccd.tif,Benign,ytma49_072303,Inverse Binary Thresholding,0.2,0.1573,0.0854,0.8437,0.9086,0.8426,0.0861,16.945,1.606
+ytma49_072303_benign2_ccd.tif,Benign,ytma49_072303,Adaptive Mean Thresholding,1.05,0.1028,0.0542,0.7405,0.9253,0.7375,0.0544,27.314,1.606
+ytma49_072303_benign2_ccd.tif,Benign,ytma49_072303,Adaptive Gaussian Thresholding,4.98,0.1078,0.057,0.7651,0.8833,0.7632,0.0574,24.719,1.606
+ytma49_072303_benign2_ccd.tif,Benign,ytma49_072303,K-Means Clustering,176.95,0.1562,0.0847,0.8419,0.9113,0.8408,0.0854,17.132,1.606
+ytma49_072303_benign2_ccd.tif,Benign,ytma49_072303,Watershed (Distance Transform),48.98,0.1079,0.057,0.7373,0.9889,0.7332,0.057,27.84,1.606
+ytma49_072303_benign2_ccd.tif,Benign,ytma49_072303,Active Contour (Chan-Vese),581.29,0.0969,0.0509,0.7098,0.969,0.7056,0.051,30.524,1.606
+ytma49_072303_malignant1_ccd.tif,Malignant,ytma49_072303,Otsu Automatic Thresholding,0.54,0.0766,0.0398,0.5806,0.9545,0.5737,0.0399,43.596,1.823
+ytma49_072303_malignant1_ccd.tif,Malignant,ytma49_072303,Global Binary Thresholding,0.2,0.0263,0.0133,0.0631,0.6946,0.0514,0.0134,94.4,1.823
+ytma49_072303_malignant1_ccd.tif,Malignant,ytma49_072303,Inverse Binary Thresholding,0.19,0.1025,0.054,0.742,0.8076,0.7408,0.0547,26.924,1.823
+ytma49_072303_malignant1_ccd.tif,Malignant,ytma49_072303,Adaptive Mean Thresholding,2.81,0.0835,0.0435,0.6405,0.8975,0.6358,0.0438,37.396,1.823
+ytma49_072303_malignant1_ccd.tif,Malignant,ytma49_072303,Adaptive Gaussian Thresholding,4.74,0.0818,0.0427,0.6767,0.79,0.6746,0.0431,33.39,1.823
+ytma49_072303_malignant1_ccd.tif,Malignant,ytma49_072303,K-Means Clustering,240.67,0.1025,0.054,0.742,0.8076,0.7408,0.0547,26.924,1.823
+ytma49_072303_malignant1_ccd.tif,Malignant,ytma49_072303,Watershed (Distance Transform),39.91,0.0594,0.0306,0.8553,0.2504,0.8665,0.0337,13.56,1.823
+ytma49_072303_malignant1_ccd.tif,Malignant,ytma49_072303,Active Contour (Chan-Vese),705.18,0.079,0.0411,0.6099,0.9176,0.6042,0.0413,40.534,1.823
+ytma49_072303_malignant2_ccd.tif,Malignant,ytma49_072303,Otsu Automatic Thresholding,0.4,0.1325,0.0709,0.7537,0.9768,0.7493,0.071,26.469,1.925
+ytma49_072303_malignant2_ccd.tif,Malignant,ytma49_072303,Global Binary Thresholding,0.29,0.0364,0.0185,0.0378,0.9434,0.02,0.0185,97.929,1.925
+ytma49_072303_malignant2_ccd.tif,Malignant,ytma49_072303,Inverse Binary Thresholding,0.19,0.1662,0.0906,0.829,0.8852,0.8279,0.0917,18.586,1.925
+ytma49_072303_malignant2_ccd.tif,Malignant,ytma49_072303,Adaptive Mean Thresholding,1.55,0.1085,0.0574,0.7112,0.9127,0.7073,0.0577,30.466,1.925
+ytma49_072303_malignant2_ccd.tif,Malignant,ytma49_072303,Adaptive Gaussian Thresholding,5.41,0.1048,0.0553,0.7311,0.8178,0.7294,0.056,28.114,1.925
+ytma49_072303_malignant2_ccd.tif,Malignant,ytma49_072303,K-Means Clustering,158.75,0.1662,0.0906,0.829,0.8852,0.8279,0.0917,18.586,1.925
+ytma49_072303_malignant2_ccd.tif,Malignant,ytma49_072303,Watershed (Distance Transform),44.74,0.1741,0.0954,0.8403,0.8746,0.8396,0.0967,17.412,1.925
+ytma49_072303_malignant2_ccd.tif,Malignant,ytma49_072303,Active Contour (Chan-Vese),575.19,0.1442,0.0777,0.7836,0.947,0.7804,0.078,23.363,1.925
+ytma49_111003_benign1_ccd.tif,Benign,ytma49_111003,Otsu Automatic Thresholding,1.19,0.274,0.1587,0.8697,0.9973,0.8664,0.1588,15.487,2.466
+ytma49_111003_benign1_ccd.tif,Benign,ytma49_111003,Global Binary Thresholding,0.33,0.0482,0.0247,0.026,1.0,0.0014,0.0247,99.865,2.466
+ytma49_111003_benign1_ccd.tif,Benign,ytma49_111003,Inverse Binary Thresholding,0.2,0.3589,0.2187,0.9145,0.9712,0.913,0.2201,10.879,2.466
+ytma49_111003_benign1_ccd.tif,Benign,ytma49_111003,Adaptive Mean Thresholding,3.08,0.2555,0.1465,0.8665,0.9293,0.8649,0.1481,15.47,2.466
+ytma49_111003_benign1_ccd.tif,Benign,ytma49_111003,Adaptive Gaussian Thresholding,12.53,0.2669,0.154,0.8908,0.8061,0.8929,0.1599,12.429,2.466
+ytma49_111003_benign1_ccd.tif,Benign,ytma49_111003,K-Means Clustering,255.34,0.3478,0.2105,0.9095,0.9787,0.9077,0.2115,11.412,2.466
+ytma49_111003_benign1_ccd.tif,Benign,ytma49_111003,Watershed (Distance Transform),37.82,0.2946,0.1727,0.8999,0.8475,0.9012,0.1783,11.724,2.466
+ytma49_111003_benign1_ccd.tif,Benign,ytma49_111003,Active Contour (Chan-Vese),497.18,0.277,0.1607,0.8732,0.985,0.8704,0.1611,15.074,2.466
+ytma49_111003_benign2_ccd.tif,Benign,ytma49_111003,Otsu Automatic Thresholding,0.41,0.0516,0.0265,0.6609,0.9568,0.658,0.0265,34.787,0.963
+ytma49_111003_benign2_ccd.tif,Benign,ytma49_111003,Global Binary Thresholding,0.2,0.0195,0.0098,0.0292,1.0,0.0197,0.0098,98.048,0.963
+ytma49_111003_benign2_ccd.tif,Benign,ytma49_111003,Inverse Binary Thresholding,0.19,0.0733,0.038,0.7853,0.8817,0.7843,0.0382,22.209,0.963
+ytma49_111003_benign2_ccd.tif,Benign,ytma49_111003,Adaptive Mean Thresholding,2.33,0.0567,0.0292,0.6908,0.9654,0.6882,0.0292,31.813,0.963
+ytma49_111003_benign2_ccd.tif,Benign,ytma49_111003,Adaptive Gaussian Thresholding,11.4,0.0575,0.0296,0.7055,0.9327,0.7033,0.0297,30.283,0.963
+ytma49_111003_benign2_ccd.tif,Benign,ytma49_111003,K-Means Clustering,184.66,0.077,0.0401,0.8036,0.8508,0.8032,0.0403,20.313,0.963
+ytma49_111003_benign2_ccd.tif,Benign,ytma49_111003,Watershed (Distance Transform),47.19,0.0127,0.0064,0.8058,0.1295,0.8124,0.0067,18.708,0.963
+ytma49_111003_benign2_ccd.tif,Benign,ytma49_111003,Active Contour (Chan-Vese),577.66,0.0515,0.0264,0.699,0.8488,0.6975,0.0266,30.772,0.963
+ytma49_111003_benign3_ccd.tif,Benign,ytma49_111003,Otsu Automatic Thresholding,1.12,0.1583,0.086,0.8052,0.9759,0.8019,0.0861,21.267,1.877
+ytma49_111003_benign3_ccd.tif,Benign,ytma49_111003,Global Binary Thresholding,0.2,0.0374,0.0191,0.0341,1.0,0.0156,0.0191,98.468,1.877
+ytma49_111003_benign3_ccd.tif,Benign,ytma49_111003,Inverse Binary Thresholding,0.18,0.2231,0.1256,0.88,0.9176,0.8793,0.127,13.564,1.877
+ytma49_111003_benign3_ccd.tif,Benign,ytma49_111003,Adaptive Mean Thresholding,1.68,0.1252,0.0668,0.7672,0.8873,0.7649,0.0673,24.732,1.877
+ytma49_111003_benign3_ccd.tif,Benign,ytma49_111003,Adaptive Gaussian Thresholding,5.68,0.136,0.073,0.7977,0.8481,0.7968,0.0739,21.535,1.877
+ytma49_111003_benign3_ccd.tif,Benign,ytma49_111003,K-Means Clustering,179.84,0.2242,0.1263,0.8822,0.9069,0.8817,0.1279,13.308,1.877
+ytma49_111003_benign3_ccd.tif,Benign,ytma49_111003,Watershed (Distance Transform),39.99,0.1942,0.1075,0.8549,0.9319,0.8534,0.1084,16.136,1.877
+ytma49_111003_benign3_ccd.tif,Benign,ytma49_111003,Active Contour (Chan-Vese),493.15,0.1738,0.0952,0.8341,0.9299,0.8322,0.0959,18.208,1.877
+ytma49_111003_malignant1_ccd.tif,Malignant,ytma49_111003,Otsu Automatic Thresholding,0.45,0.0739,0.0384,0.3892,0.9858,0.3741,0.0384,63.481,2.473
+ytma49_111003_malignant1_ccd.tif,Malignant,ytma49_111003,Global Binary Thresholding,0.2,0.049,0.0251,0.0405,1.0,0.0161,0.0251,98.425,2.473
+ytma49_111003_malignant1_ccd.tif,Malignant,ytma49_111003,Inverse Binary Thresholding,0.24,0.1332,0.0714,0.8,0.6216,0.8045,0.0746,20.604,2.473
+ytma49_111003_malignant1_ccd.tif,Malignant,ytma49_111003,Adaptive Mean Thresholding,0.95,0.1109,0.0587,0.6894,0.7833,0.687,0.0597,32.461,2.473
+ytma49_111003_malignant1_ccd.tif,Malignant,ytma49_111003,Adaptive Gaussian Thresholding,6.07,0.1094,0.0578,0.7263,0.6795,0.7275,0.0595,28.256,2.473
+ytma49_111003_malignant1_ccd.tif,Malignant,ytma49_111003,K-Means Clustering,193.62,0.132,0.0706,0.7952,0.6296,0.7994,0.0737,21.122,2.473
+ytma49_111003_malignant1_ccd.tif,Malignant,ytma49_111003,Watershed (Distance Transform),88.89,0.0778,0.0405,0.4239,0.9827,0.4097,0.0405,60.0,2.473
+ytma49_111003_malignant1_ccd.tif,Malignant,ytma49_111003,Active Contour (Chan-Vese),872.07,0.0733,0.0381,0.3839,0.986,0.3687,0.0381,64.009,2.473
+ytma49_111003_malignant2_ccd.tif,Malignant,ytma49_111003,Otsu Automatic Thresholding,1.17,0.0821,0.0428,0.6404,0.9805,0.6347,0.0429,37.538,1.641
+ytma49_111003_malignant2_ccd.tif,Malignant,ytma49_111003,Global Binary Thresholding,0.17,0.0292,0.0148,0.0612,0.8602,0.0479,0.0148,95.061,1.641
+ytma49_111003_malignant2_ccd.tif,Malignant,ytma49_111003,Inverse Binary Thresholding,0.16,0.1098,0.0581,0.7695,0.8662,0.7679,0.0586,24.25,1.641
+ytma49_111003_malignant2_ccd.tif,Malignant,ytma49_111003,Adaptive Mean Thresholding,1.51,0.0897,0.047,0.6932,0.9212,0.6894,0.0471,32.061,1.641
+ytma49_111003_malignant2_ccd.tif,Malignant,ytma49_111003,Adaptive Gaussian Thresholding,5.8,0.0922,0.0483,0.7205,0.8651,0.7181,0.0487,29.15,1.641
+ytma49_111003_malignant2_ccd.tif,Malignant,ytma49_111003,K-Means Clustering,220.68,0.1132,0.06,0.7817,0.8495,0.7806,0.0607,22.975,1.641
+ytma49_111003_malignant2_ccd.tif,Malignant,ytma49_111003,Watershed (Distance Transform),47.01,0.0865,0.0452,0.7661,0.6753,0.7676,0.0462,23.965,1.641
+ytma49_111003_malignant2_ccd.tif,Malignant,ytma49_111003,Active Contour (Chan-Vese),860.61,0.0837,0.0437,0.667,0.9269,0.6626,0.0438,34.703,1.641
+ytma49_111003_malignant3_ccd.tif,Malignant,ytma49_111003,Otsu Automatic Thresholding,0.39,0.0811,0.0422,0.8,0.9307,0.7988,0.0424,20.814,0.948
+ytma49_111003_malignant3_ccd.tif,Malignant,ytma49_111003,Global Binary Thresholding,0.22,0.0193,0.0097,0.0347,1.0,0.0255,0.0097,97.479,0.948
+ytma49_111003_malignant3_ccd.tif,Malignant,ytma49_111003,Inverse Binary Thresholding,0.2,0.0938,0.0492,0.8426,0.8598,0.8424,0.0496,16.423,0.948
+ytma49_111003_malignant3_ccd.tif,Malignant,ytma49_111003,Adaptive Mean Thresholding,0.98,0.0593,0.0306,0.714,0.9514,0.7117,0.0306,29.457,0.948
+ytma49_111003_malignant3_ccd.tif,Malignant,ytma49_111003,Adaptive Gaussian Thresholding,5.08,0.062,0.032,0.7343,0.927,0.7325,0.0321,27.378,0.948
+ytma49_111003_malignant3_ccd.tif,Malignant,ytma49_111003,K-Means Clustering,169.71,0.0938,0.0492,0.8426,0.8598,0.8424,0.0496,16.423,0.948
+ytma49_111003_malignant3_ccd.tif,Malignant,ytma49_111003,Watershed (Distance Transform),40.4,0.0749,0.0389,0.8368,0.697,0.8381,0.0396,16.694,0.948
+ytma49_111003_malignant3_ccd.tif,Malignant,ytma49_111003,Active Contour (Chan-Vese),502.89,0.0828,0.0432,0.8244,0.8367,0.8243,0.0436,18.197,0.948
+ytma49_111303_benign1_ccd.tif,Benign,ytma49_111303,Otsu Automatic Thresholding,0.41,0.225,0.1268,0.8388,0.9665,0.8357,0.1273,18.376,2.421
+ytma49_111303_benign1_ccd.tif,Benign,ytma49_111303,Global Binary Thresholding,0.3,0.0457,0.0234,0.0357,0.9529,0.013,0.0234,98.621,2.421
+ytma49_111303_benign1_ccd.tif,Benign,ytma49_111303,Inverse Binary Thresholding,0.16,0.2653,0.1529,0.8925,0.8018,0.8947,0.1589,12.214,2.421
+ytma49_111303_benign1_ccd.tif,Benign,ytma49_111303,Adaptive Mean Thresholding,1.0,0.1478,0.0798,0.7503,0.8941,0.7467,0.0805,26.88,2.421
+ytma49_111303_benign1_ccd.tif,Benign,ytma49_111303,Adaptive Gaussian Thresholding,4.7,0.156,0.0846,0.7764,0.8539,0.7744,0.0859,24.077,2.421
+ytma49_111303_benign1_ccd.tif,Benign,ytma49_111303,K-Means Clustering,150.5,0.2593,0.149,0.8783,0.8797,0.8783,0.1521,14.005,2.421
+ytma49_111303_benign1_ccd.tif,Benign,ytma49_111303,Watershed (Distance Transform),38.31,0.2401,0.1364,0.8729,0.8294,0.874,0.1404,14.304,2.421
+ytma49_111303_benign1_ccd.tif,Benign,ytma49_111303,Active Contour (Chan-Vese),502.12,0.2284,0.1289,0.8536,0.8953,0.8525,0.1309,16.559,2.421
+ytma49_111303_benign2_ccd.tif,Benign,ytma49_111303,Otsu Automatic Thresholding,0.67,0.2204,0.1238,0.8503,0.9809,0.8474,0.1241,17.047,2.157
+ytma49_111303_benign2_ccd.tif,Benign,ytma49_111303,Global Binary Thresholding,0.19,0.0248,0.0126,0.0248,0.5747,0.0127,0.0127,97.841,2.157
+ytma49_111303_benign2_ccd.tif,Benign,ytma49_111303,Inverse Binary Thresholding,0.37,0.2644,0.1523,0.8884,0.9294,0.8875,0.1541,13.01,2.157
+ytma49_111303_benign2_ccd.tif,Benign,ytma49_111303,Adaptive Mean Thresholding,3.07,0.1573,0.0854,0.7835,0.9367,0.7801,0.0859,23.536,2.157
+ytma49_111303_benign2_ccd.tif,Benign,ytma49_111303,Adaptive Gaussian Thresholding,4.99,0.1656,0.0903,0.8058,0.8932,0.8039,0.0913,21.112,2.157
+ytma49_111303_benign2_ccd.tif,Benign,ytma49_111303,K-Means Clustering,136.77,0.2596,0.1492,0.8842,0.941,0.883,0.1506,13.482,2.157
+ytma49_111303_benign2_ccd.tif,Benign,ytma49_111303,Watershed (Distance Transform),39.77,0.2317,0.1311,0.8644,0.9479,0.8626,0.132,15.491,2.157
+ytma49_111303_benign2_ccd.tif,Benign,ytma49_111303,Active Contour (Chan-Vese),492.39,0.2287,0.1291,0.8664,0.9186,0.8652,0.1306,15.17,2.157
+ytma49_111303_benign3_ccd.tif,Benign,ytma49_111303,Otsu Automatic Thresholding,0.41,0.2576,0.1478,0.8964,0.9966,0.8946,0.1479,12.15,1.803
+ytma49_111303_benign3_ccd.tif,Benign,ytma49_111303,Global Binary Thresholding,0.19,0.0355,0.0181,0.0195,1.0,0.0015,0.0181,99.85,1.803
+ytma49_111303_benign3_ccd.tif,Benign,ytma49_111303,Inverse Binary Thresholding,0.17,0.3997,0.2498,0.9499,0.925,0.9504,0.255,6.542,1.803
+ytma49_111303_benign3_ccd.tif,Benign,ytma49_111303,Adaptive Mean Thresholding,0.98,0.144,0.0776,0.8052,0.9086,0.8033,0.0782,20.954,1.803
+ytma49_111303_benign3_ccd.tif,Benign,ytma49_111303,Adaptive Gaussian Thresholding,5.42,0.1511,0.0817,0.8394,0.7926,0.8402,0.0835,17.118,1.803
+ytma49_111303_benign3_ccd.tif,Benign,ytma49_111303,K-Means Clustering,211.75,0.353,0.2143,0.9357,0.9725,0.935,0.2156,8.134,1.803
+ytma49_111303_benign3_ccd.tif,Benign,ytma49_111303,Watershed (Distance Transform),35.95,0.3514,0.2131,0.9427,0.8609,0.9442,0.2207,7.033,1.803
+ytma49_111303_benign3_ccd.tif,Benign,ytma49_111303,Active Contour (Chan-Vese),629.7,0.3031,0.1786,0.9193,0.9736,0.9183,0.1795,9.78,1.803
+ytma49_111303_malignant1_ccd.tif,Malignant,ytma49_111303,Otsu Automatic Thresholding,0.44,0.1467,0.0791,0.7601,0.9205,0.7564,0.0797,25.873,2.24
+ytma49_111303_malignant1_ccd.tif,Malignant,ytma49_111303,Global Binary Thresholding,0.2,0.0442,0.0226,0.0309,1.0,0.0087,0.0226,99.149,2.24
+ytma49_111303_malignant1_ccd.tif,Malignant,ytma49_111303,Inverse Binary Thresholding,0.19,0.1692,0.0924,0.8692,0.5945,0.8755,0.0986,13.502,2.24
+ytma49_111303_malignant1_ccd.tif,Malignant,ytma49_111303,Adaptive Mean Thresholding,2.74,0.1296,0.0693,0.735,0.8806,0.7317,0.0699,28.203,2.24
+ytma49_111303_malignant1_ccd.tif,Malignant,ytma49_111303,Adaptive Gaussian Thresholding,11.47,0.1348,0.0723,0.7535,0.8576,0.7511,0.0732,26.253,2.24
+ytma49_111303_malignant1_ccd.tif,Malignant,ytma49_111303,K-Means Clustering,187.41,0.1663,0.0907,0.8208,0.7978,0.8213,0.0928,19.255,2.24
+ytma49_111303_malignant1_ccd.tif,Malignant,ytma49_111303,Watershed (Distance Transform),54.34,0.1526,0.0826,0.7865,0.8584,0.7848,0.0838,22.959,2.24
+ytma49_111303_malignant1_ccd.tif,Malignant,ytma49_111303,Active Contour (Chan-Vese),526.29,0.1513,0.0819,0.7916,0.8294,0.7907,0.0833,22.316,2.24
+ytma49_111303_malignant2_ccd.tif,Malignant,ytma49_111303,Otsu Automatic Thresholding,0.43,0.13,0.0695,0.7288,0.963,0.7238,0.0697,29.066,2.104
+ytma49_111303_malignant2_ccd.tif,Malignant,ytma49_111303,Global Binary Thresholding,0.22,0.0418,0.0213,0.0354,1.0,0.0147,0.0213,98.562,2.104
+ytma49_111303_malignant2_ccd.tif,Malignant,ytma49_111303,Inverse Binary Thresholding,0.2,0.2035,0.1133,0.8802,0.7278,0.8835,0.1183,12.94,2.104
+ytma49_111303_malignant2_ccd.tif,Malignant,ytma49_111303,Adaptive Mean Thresholding,0.98,0.1351,0.0725,0.7564,0.9047,0.7532,0.073,26.06,2.104
+ytma49_111303_malignant2_ccd.tif,Malignant,ytma49_111303,Adaptive Gaussian Thresholding,5.28,0.1439,0.0776,0.7909,0.8356,0.79,0.0788,22.321,2.104
+ytma49_111303_malignant2_ccd.tif,Malignant,ytma49_111303,K-Means Clustering,179.88,0.1751,0.0959,0.8298,0.8585,0.8292,0.0975,18.528,2.104
+ytma49_111303_malignant2_ccd.tif,Malignant,ytma49_111303,Watershed (Distance Transform),56.73,0.1445,0.0779,0.7783,0.8903,0.7759,0.0786,23.816,2.104
+ytma49_111303_malignant2_ccd.tif,Malignant,ytma49_111303,Active Contour (Chan-Vese),512.5,0.1308,0.07,0.737,0.9407,0.7327,0.0703,28.151,2.104
+ytma49_111303_malignant3_ccd.tif,Malignant,ytma49_111303,Otsu Automatic Thresholding,0.41,0.0809,0.0422,0.7999,0.9633,0.7983,0.0422,20.862,0.915
+ytma49_111303_malignant3_ccd.tif,Malignant,ytma49_111303,Global Binary Thresholding,0.24,0.0181,0.0091,0.0176,0.9908,0.0086,0.0091,99.14,0.915
+ytma49_111303_malignant3_ccd.tif,Malignant,ytma49_111303,Inverse Binary Thresholding,0.17,0.1054,0.0556,0.8806,0.7688,0.8817,0.0566,12.429,0.915
+ytma49_111303_malignant3_ccd.tif,Malignant,ytma49_111303,Adaptive Mean Thresholding,1.68,0.0628,0.0324,0.7342,0.9736,0.732,0.0324,27.447,0.915
+ytma49_111303_malignant3_ccd.tif,Malignant,ytma49_111303,Adaptive Gaussian Thresholding,6.5,0.0657,0.0339,0.7559,0.938,0.7542,0.034,25.212,0.915
+ytma49_111303_malignant3_ccd.tif,Malignant,ytma49_111303,K-Means Clustering,227.9,0.0932,0.0489,0.8405,0.8959,0.84,0.0491,16.676,0.915
+ytma49_111303_malignant3_ccd.tif,Malignant,ytma49_111303,Watershed (Distance Transform),46.62,0.0863,0.0451,0.8253,0.9021,0.8246,0.0453,18.204,0.915
+ytma49_111303_malignant3_ccd.tif,Malignant,ytma49_111303,Active Contour (Chan-Vese),499.62,0.0844,0.0441,0.8244,0.8846,0.8239,0.0443,18.26,0.915
+ytma55_030603_benign1_ccd.tif,Benign,ytma55_030603,Otsu Automatic Thresholding,0.68,0.1245,0.0664,0.8228,0.9261,0.8214,0.0667,18.879,1.36
+ytma55_030603_benign1_ccd.tif,Benign,ytma55_030603,Global Binary Thresholding,0.18,0.0271,0.0137,0.0224,1.0,0.0089,0.0137,99.118,1.36
+ytma55_030603_benign1_ccd.tif,Benign,ytma55_030603,Inverse Binary Thresholding,0.19,0.1342,0.0719,0.8978,0.5823,0.9021,0.0758,10.444,1.36
+ytma55_030603_benign1_ccd.tif,Benign,ytma55_030603,Adaptive Mean Thresholding,0.97,0.0998,0.0525,0.7813,0.8913,0.7798,0.0529,22.935,1.36
+ytma55_030603_benign1_ccd.tif,Benign,ytma55_030603,Adaptive Gaussian Thresholding,5.23,0.1057,0.0558,0.8142,0.8069,0.8143,0.0565,19.416,1.36
+ytma55_030603_benign1_ccd.tif,Benign,ytma55_030603,K-Means Clustering,142.14,0.1332,0.0714,0.8511,0.8416,0.8512,0.0723,15.822,1.36
+ytma55_030603_benign1_ccd.tif,Benign,ytma55_030603,Watershed (Distance Transform),31.61,0.1157,0.0614,0.8952,0.5041,0.9006,0.0653,10.494,1.36
+ytma55_030603_benign1_ccd.tif,Benign,ytma55_030603,Active Contour (Chan-Vese),506.49,0.1257,0.0671,0.8374,0.8593,0.8371,0.0678,17.239,1.36
+ytma55_030603_benign2_ccd.tif,Benign,ytma55_030603,Otsu Automatic Thresholding,0.42,0.1195,0.0635,0.8041,0.966,0.8018,0.0637,20.873,1.376
+ytma55_030603_benign2_ccd.tif,Benign,ytma55_030603,Global Binary Thresholding,0.32,0.0262,0.0133,0.0184,0.96,0.0052,0.0133,99.428,1.376
+ytma55_030603_benign2_ccd.tif,Benign,ytma55_030603,Inverse Binary Thresholding,0.21,0.1487,0.0803,0.9109,0.5656,0.9157,0.0856,9.091,1.376
+ytma55_030603_benign2_ccd.tif,Benign,ytma55_030603,Adaptive Mean Thresholding,1.02,0.102,0.0537,0.7764,0.9228,0.7743,0.054,23.527,1.376
+ytma55_030603_benign2_ccd.tif,Benign,ytma55_030603,Adaptive Gaussian Thresholding,10.52,0.1042,0.0549,0.7976,0.8551,0.7968,0.0555,21.218,1.376
+ytma55_030603_benign2_ccd.tif,Benign,ytma55_030603,K-Means Clustering,154.04,0.1493,0.0807,0.8672,0.8473,0.8674,0.0819,14.24,1.376
+ytma55_030603_benign2_ccd.tif,Benign,ytma55_030603,Watershed (Distance Transform),44.17,0.1304,0.0697,0.8285,0.9339,0.827,0.0701,18.343,1.376
+ytma55_030603_benign2_ccd.tif,Benign,ytma55_030603,Active Contour (Chan-Vese),503.51,0.1241,0.0661,0.8257,0.8973,0.8247,0.0666,18.527,1.376
+ytma55_030603_benign3_ccd.tif,Benign,ytma55_030603,Otsu Automatic Thresholding,0.45,0.1398,0.0751,0.7735,0.9893,0.7694,0.0752,24.476,1.861
+ytma55_030603_benign3_ccd.tif,Benign,ytma55_030603,Global Binary Thresholding,0.27,0.0366,0.0186,0.0196,1.0,0.0011,0.0186,99.896,1.861
+ytma55_030603_benign3_ccd.tif,Benign,ytma55_030603,Inverse Binary Thresholding,0.18,0.214,0.1198,0.9131,0.6354,0.9184,0.1287,9.19,1.861
+ytma55_030603_benign3_ccd.tif,Benign,ytma55_030603,Adaptive Mean Thresholding,0.99,0.1846,0.1017,0.8516,0.9025,0.8507,0.1028,16.334,1.861
+ytma55_030603_benign3_ccd.tif,Benign,ytma55_030603,Adaptive Gaussian Thresholding,4.58,0.1952,0.1082,0.8687,0.8561,0.8689,0.1102,14.46,1.861
+ytma55_030603_benign3_ccd.tif,Benign,ytma55_030603,K-Means Clustering,169.74,0.2227,0.1253,0.8977,0.788,0.8997,0.1297,11.305,1.861
+ytma55_030603_benign3_ccd.tif,Benign,ytma55_030603,Watershed (Distance Transform),36.06,0.1219,0.0649,0.8136,0.6956,0.8158,0.0668,19.371,1.861
+ytma55_030603_benign3_ccd.tif,Benign,ytma55_030603,Active Contour (Chan-Vese),488.27,0.1319,0.0706,0.7618,0.9723,0.7578,0.0707,25.581,1.861
+ytma55_030603_benign4_ccd.tif,Benign,ytma55_030603,Otsu Automatic Thresholding,0.71,0.108,0.0571,0.801,0.962,0.7989,0.0572,21.061,1.253
+ytma55_030603_benign4_ccd.tif,Benign,ytma55_030603,Global Binary Thresholding,0.3,0.0251,0.0127,0.026,1.0,0.0136,0.0127,98.655,1.253
+ytma55_030603_benign4_ccd.tif,Benign,ytma55_030603,Inverse Binary Thresholding,0.24,0.1402,0.0754,0.9079,0.5996,0.9118,0.0794,9.462,1.253
+ytma55_030603_benign4_ccd.tif,Benign,ytma55_030603,Adaptive Mean Thresholding,0.97,0.0956,0.0502,0.7912,0.8812,0.7901,0.0506,21.834,1.253
+ytma55_030603_benign4_ccd.tif,Benign,ytma55_030603,Adaptive Gaussian Thresholding,5.77,0.1009,0.0531,0.8298,0.7623,0.8307,0.054,17.677,1.253
+ytma55_030603_benign4_ccd.tif,Benign,ytma55_030603,K-Means Clustering,194.13,0.1314,0.0703,0.8554,0.8734,0.8551,0.0711,15.4,1.253
+ytma55_030603_benign4_ccd.tif,Benign,ytma55_030603,Watershed (Distance Transform),23.78,0.1918,0.1061,0.9495,0.4788,0.9554,0.1199,5.001,1.253
+ytma55_030603_benign4_ccd.tif,Benign,ytma55_030603,Active Contour (Chan-Vese),494.59,0.1108,0.0586,0.815,0.92,0.8137,0.0589,19.552,1.253
+ytma55_030603_benign5_ccd.tif,Benign,ytma55_030603,Otsu Automatic Thresholding,0.79,0.2508,0.1433,0.8302,0.9954,0.8253,0.1434,19.808,2.855
+ytma55_030603_benign5_ccd.tif,Benign,ytma55_030603,Global Binary Thresholding,0.23,0.0564,0.029,0.044,1.0,0.0159,0.029,98.455,2.855
+ytma55_030603_benign5_ccd.tif,Benign,ytma55_030603,Inverse Binary Thresholding,0.21,0.3451,0.2086,0.8997,0.9257,0.899,0.2121,12.458,2.855
+ytma55_030603_benign5_ccd.tif,Benign,ytma55_030603,Adaptive Mean Thresholding,0.99,0.2439,0.1389,0.8444,0.8797,0.8433,0.1416,17.732,2.855
+ytma55_030603_benign5_ccd.tif,Benign,ytma55_030603,Adaptive Gaussian Thresholding,5.06,0.2661,0.1534,0.8692,0.8308,0.8703,0.1584,14.972,2.855
+ytma55_030603_benign5_ccd.tif,Benign,ytma55_030603,K-Means Clustering,167.85,0.3451,0.2086,0.8997,0.9257,0.899,0.2121,12.458,2.855
+ytma55_030603_benign5_ccd.tif,Benign,ytma55_030603,Watershed (Distance Transform),32.29,0.2916,0.1707,0.8888,0.8015,0.8914,0.1782,12.836,2.855
+ytma55_030603_benign5_ccd.tif,Benign,ytma55_030603,Active Contour (Chan-Vese),536.07,0.2524,0.1444,0.8334,0.9849,0.829,0.1447,19.424,2.855
+ytma55_030603_benign6_ccd.tif,Benign,ytma55_030603,Otsu Automatic Thresholding,0.59,0.1371,0.0736,0.8994,0.989,0.8987,0.0736,10.85,0.808
+ytma55_030603_benign6_ccd.tif,Benign,ytma55_030603,Global Binary Thresholding,0.22,0.016,0.0081,0.0083,1.0,0.0002,0.0081,99.981,0.808
+ytma55_030603_benign6_ccd.tif,Benign,ytma55_030603,Inverse Binary Thresholding,0.25,0.2153,0.1206,0.957,0.7296,0.9589,0.1263,4.667,0.808
+ytma55_030603_benign6_ccd.tif,Benign,ytma55_030603,Adaptive Mean Thresholding,1.01,0.1068,0.0564,0.872,0.9473,0.8714,0.0566,13.519,0.808
+ytma55_030603_benign6_ccd.tif,Benign,ytma55_030603,Adaptive Gaussian Thresholding,4.61,0.1226,0.0653,0.8948,0.9102,0.8947,0.0657,11.182,0.808
+ytma55_030603_benign6_ccd.tif,Benign,ytma55_030603,K-Means Clustering,196.98,0.2013,0.1119,0.9417,0.9091,0.942,0.1132,6.489,0.808
+ytma55_030603_benign6_ccd.tif,Benign,ytma55_030603,Watershed (Distance Transform),32.97,0.1458,0.0786,0.9109,0.9413,0.9107,0.079,9.621,0.808
+ytma55_030603_benign6_ccd.tif,Benign,ytma55_030603,Active Contour (Chan-Vese),480.47,0.1406,0.0756,0.905,0.9619,0.9046,0.0758,10.244,0.808

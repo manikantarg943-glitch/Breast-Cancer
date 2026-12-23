@@ -1,0 +1,29 @@
+# Large raw dataset (excluded for repository size; lightweight samples/ are included)
+Dataset/
+dataset/
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local environment files
+.env
+.streamlit/secrets.toml
+
+# Temporary and runtime output caches
+outputs/temp/
+outputs/*.tmp
+*.log
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
